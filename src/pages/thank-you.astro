@@ -1,0 +1,27 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Message Sent | Haynes Industrial"
+  description="Thanks for reaching out. We'll be in touch shortly."
+>
+  <main>
+    <section class="bg-brand-900 py-24">
+      <div class="section-container">
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand-400">Message Sent</p>
+        <h1 class="mt-4 text-5xl font-bold text-white leading-none md:text-6xl">
+          Thank You
+        </h1>
+        <div class="mt-4 h-1 w-10 bg-brand-500"></div>
+        <p class="mt-6 max-w-xl text-xl text-brand-200 leading-relaxed">
+          We received your message and will be in touch shortly. For urgent matters, call us directly at
+          <a href="tel:9166729417" class="text-white underline hover:text-brand-200">916-672-9417</a>.
+        </p>
+        <a href="/" class="btn-primary mt-10 inline-block px-8 py-4 text-sm">
+          Back to Home
+        </a>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
