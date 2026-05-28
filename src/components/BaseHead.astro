@@ -80,6 +80,15 @@ const canonical = new URL(canonicalURL, Astro.site ?? Astro.url).href;
   href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
 />
 
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D1E8L514ST"></script>
+<script is:inline>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-D1E8L514ST');
+</script>
+
 <!-- LocalBusiness structured data -->
 <script type="application/ld+json">
   {
